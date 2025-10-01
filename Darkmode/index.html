@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Our Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <h1 class="logo">MyWebsite</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <img src="images/moon.png" id="icon">
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to My Amazing Website</h2>
+            <p>Discover services that can help you achieve your goals with style and ease.</p>
+            <a href="#services" class="cta-button">Explore Our Services</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="services" class="features">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="feature-cards">
+                <div class="feature-card">
+                    <h3>Web Design</h3>
+                    <p>We create beautiful and user-friendly websites that are responsive on all devices.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>SEO Optimization</h3>
+                    <p>Boost your website's visibility on search engines and attract more traffic.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Digital Marketing</h3>
+                    <p>Our strategies help you connect with customers and drive business growth online.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 MyWebsite. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+<script>
+    var icon = document.getElementById("icon")
+     
+    icon.onclick = function(){
+        document.body.classList.toggle("dark-theme");
+        if(document.body.classList.contains("dark-theme")){
+            icon.src = "images/sun.png"
+        }else{
+            icon.src = "images/moon.png";
+        }
+    }
+</script>
+</html>

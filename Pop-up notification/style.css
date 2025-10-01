@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'poppins',sans-serif;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background: #3c5077;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.btn{
+    padding: 10px 60px;
+    border-radius: 30px;
+    outline: 0;
+    border: 0;
+    background: rgb(97, 47, 11);
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 500;
+    &:hover{
+        background: rgb(35, 32, 32);
+    }
+}   
+.popup{
+    width: 400px;
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%) scale(0.1);
+    text-align: center;
+    padding: 0 30px 30px;
+    padding-top: 10px; 
+    visibility: hidden;
+    transition: transform 0.4s , top 0.4s;
+}
+.open-popup{
+    visibility: visible;
+    top: 50%;
+    transform: translate(-50%,-50%) scale(1);
+}
+.popup img{
+    width: 100px;
+    margin-top: -50px;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(242, 242, 242, 0.851);
+}
+.popup h2{
+    font-size: 38px;
+    font-weight: 500;
+    margin: 30px 0 10px;
+}
+.popup button{
+    width: 100%;
+    margin-top: 50px;
+    padding: 10px 0;
+    background: #6fd649;
+    color: white;
+    border: 0;
+    outline: 0;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 5px 5px rgba(81, 76, 76, 0.851);
+}

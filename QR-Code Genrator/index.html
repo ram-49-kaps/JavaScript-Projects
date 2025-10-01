@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR-code</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <p>Enter URL or TEXT</p>
+        
+        <!-- Text Input for URL/Text -->
+        <input type="text" placeholder="Text OR URL" id="qrText">
+
+        <!-- File Input for uploading a file -->
+        <input type="file" id="fileInput" accept="image/*, .txt, .pdf" onchange="handleFileUpload()">
+        
+        <div id="imgBox">
+            <img src="" id="qrImage">
+        </div>
+
+        <button onclick="generateQr()">Generate QR Code</button>
+        <button id="download-btn" style="display:none;" onclick="downloadQR()">Download QR Code</button>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
